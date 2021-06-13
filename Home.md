@@ -1,12 +1,10 @@
 # Home Court
 ### [](https://github.com/mmbarness/home_court/blob/main/README.md)Home Court
-(abstract overview)
 Home Court lets you find local pick up games in your area. 
 
 ## Background and Overview
 If you've ever walked by your local park and wanted to be a part of the group playing <insert your favorite sport here>, this app is for you. 
 
-(technical/descriptive explanation of functionality & features)
 Home Court is web application that lets you create, join, and search for ongoing pick-up games in your area.
 
 We will need to:

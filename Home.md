@@ -37,10 +37,6 @@ We will need to:
 
 
 ## Technologies and Technical Challenges
-Backend: MongoDB/Express
-Frontend: React/node.js
-Extra Technology: Google Maps API
-
 ### Backend: MongoDB/Express
 
 ### Frontend: React/Node.js
@@ -53,10 +49,32 @@ Extra Technology: Google Maps API
 * Front-End: Will Ku
 * Back-End: Matt Yu
 * Flex (Google Maps API/Full-stack): Moustafa Garcia
+### June 13
+* Set up github repo - **All**
+* Build project skeleton (react and node) - **All**
+* Create MongoDB database - **All**
+* Investigate Google Maps API methods and test collection of data - **Moustafa**
 ### Day 1
-
+* Complete user authentication setup
+* Set up user and event models
+* Start Google Maps API research and implementation
+* Construct React-Redux skeleton
 ### Day 2
+* Connect user authentication database to React front end
+* Work on home page styling 
+* Seed database with users and events - **Matt Yu**
+* Continue working on Google Maps portion
 ### Day 3
+* Integrate Google Maps API with rest of application
+* Continue seeding backend components
+* Meet to decide duties for remaining days
 ### Day 4
-### Day 5
-
+* 
+### Day 5 
+* End-to-end testing and CSS touch ups
+* Presentation rehearsal
+* Presenting project to cohort
+### Day 6
+* Complete Production README.md
+* Polish CSS styling and final design
+* Finish testing and debugging

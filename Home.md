@@ -14,6 +14,9 @@ We will need to:
 -   Integrate Google Maps API into our app with filters
 -   Build a mongoDB non-relational database to store users and event information
 -   Construct a Web application for visualization of and interaction with the collected data
+
+***
+
 Home Court is built with the MERN stack, a combination of following four technologies: MongoDB, Express, React, and Node.
 
 

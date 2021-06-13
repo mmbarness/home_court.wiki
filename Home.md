@@ -18,17 +18,22 @@ Home Court is built with the MERN stack, a combination of following four technol
 
 
 ## Functionality & MVP
--   [ ]  Chrome extension with landing page in new tab for login
--   [ ]  User authorization: sign up and log in
--   [ ]  Saving of user browsing data to database
--   [ ]  Interactive web page with data visualization of user browsing history
--   [ ]  Display popups with capsule information about links when clicking on a node in the visualization
--   [ ]  Search functionality of web page nodes
+-   [ ]  User authentication: allows new and existing users to signup and login
+
+-   [ ]  Saving of user profile
+-   [ ]  Allow users to friend other users and see their activity 
+-   [ ]  Saving of event profile
+
+-   [ ]  Interactive web page with data visualization based on user's location
+-   [ ]  Integrate Google Maps API that allows for filtered by type of sport and distance
+-   [ ]  Integrate list where search results are based on map filters
+
 -   [ ]  Production README
 
 ## Bonus Features
 
 -   [ ]  Note functionality within data visualization feature
+-   [ ]  Additional search features: capacity, friends list
 -   [ ]  Chrome Extension that visualizes data as a folder tree structure
 -   [ ]  Hosted on Chrome marketplace
 

@@ -1,5 +1,4 @@
 # Home Court
-==========
 ### [](https://github.com/mmbarness/home_court/blob/main/README.md)Home Court
 (abstract overview)
 Home Court lets you find local pick up games in your area. 

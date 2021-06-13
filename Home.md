@@ -13,14 +13,14 @@ We will need to:
 * Integrate Google Maps API into our app with filters
 * Build a mongoDB non-relational database to store users and event information
 * Construct a Web application for visualization of and interaction with the collected data
-Home Court is built with the MERN stack, a combination of following four technologies: MongoDB, Express, React, and Node.
-
 
 ## Functionality & MVP
 -   [ ]  User authentication: allows new and existing users to signup and login
 
 -   [ ]  Saving of user profile
 -   [ ]  Allow users to friend other users and see their activity 
+-   [ ]  Allow users to attend events and show attendance 
+
 -   [ ]  Saving of event profile
 
 -   [ ]  Interactive web page with data visualization based on user's location
@@ -33,10 +33,20 @@ Home Court is built with the MERN stack, a combination of following four technol
 
 -   [ ]  Note functionality within data visualization feature
 -   [ ]  Additional search features: capacity, friends list
--   [ ]  Chrome Extension that visualizes data as a folder tree structure
--   [ ]  Hosted on Chrome marketplace
+-   [ ]  Events will have a unique invitation link
+
 
 ## Technologies and Technical Challenges
+Backend: MongoDB/Express
+Frontend: React/node.js
+Extra Technology: Google Maps API
+
+Backend: MongoDB/Express
+
+Frontend: React/Node.js
+
+Extra Technology: Google Maps API 🗺
+
 
 ## Group Members and Work Breakdown
 * Team Lead:Matt Barnes

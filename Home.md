@@ -41,15 +41,22 @@ Backend: MongoDB/Express
 Frontend: React/node.js
 Extra Technology: Google Maps API
 
-Backend: MongoDB/Express
+### Backend: MongoDB/Express
 
-Frontend: React/Node.js
+### Frontend: React/Node.js
 
-Extra Technology: Google Maps API 🗺
+### Extra Technology: Google Maps API 🗺
 
 
 ## Group Members and Work Breakdown
-* Team Lead:Matt Barnes
+* Team Lead: Matt Barnes
 * Front-End: Will Ku
 * Back-End: Matt Yu
 * Flex (Google Maps API/Full-stack): Moustafa Garcia
+### Day 1
+
+### Day 2
+### Day 3
+### Day 4
+### Day 5
+

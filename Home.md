@@ -15,12 +15,10 @@ We will need to:
 -   Integrate Google Maps API into our app with filters
 -   Build a mongoDB non-relational database to store users and event information
 -   Construct a Web application for visualization of and interaction with the collected data
--   
+Home Court is built with the MERN stack, a combination of following four technologies: MongoDB, Express, React, and Node.
 
 
-[](https://github.com/Kyle01/rabbit_hole_rescue/blob/master/misc_docs/README.md#functionality--mvp)Functionality & MVP
-----------------------------------------------------------------------------------------------------------------------
-
+## Functionality & MVP
 -   [ ]  Chrome extension with landing page in new tab for login
 -   [ ]  User authorization: sign up and log in
 -   [ ]  Saving of user browsing data to database
@@ -29,7 +27,7 @@ We will need to:
 -   [ ]  Search functionality of web page nodes
 -   [ ]  Production README
 
-#### [](https://github.com/Kyle01/rabbit_hole_rescue/blob/master/misc_docs/README.md#bonus-features)Bonus Features
+## Bonus Features
 
 -   [ ]  Note functionality within data visualization feature
 -   [ ]  Chrome Extension that visualizes data as a folder tree structure

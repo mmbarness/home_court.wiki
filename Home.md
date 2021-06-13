@@ -48,9 +48,9 @@ We will need to:
 * Team Lead: Matt Barnes
 * Front-End: Will Ku
 * Back-End: Matt Yu
-* Flex (Google Maps API/Full-stack): Moustafa Garcia
+* Flex: Moustafa Garcia
 ### June 13
-* Set up github repo - **All**
+* Set up GitHub repo - **All**
 * Build project skeleton (react and node) - **All**
 * Create MongoDB database - **All**
 * Investigate Google Maps API methods and test collection of data - **Moustafa**
@@ -62,14 +62,15 @@ We will need to:
 ### Day 2
 * Connect user authentication database to React front end
 * Work on home page styling 
-* Seed database with users and events - **Matt Yu**
+* Seed database with users and events - **Matt Y.**
 * Continue working on Google Maps portion
 ### Day 3
 * Integrate Google Maps API with rest of application
 * Continue seeding backend components
 * Meet to decide duties for remaining days
 ### Day 4
-* 
+* Add modals to visualization - **Will**
+* Complete visualization of data on Web application
 ### Day 5 
 * End-to-end testing and CSS touch ups
 * Presentation rehearsal

@@ -10,13 +10,9 @@ If you've ever walked by your local park and wanted to be a part of the group pl
 Home Court is web application that lets you create, join, and search for ongoing pick-up games in your area.
 
 We will need to:
-
--   Integrate Google Maps API into our app with filters
--   Build a mongoDB non-relational database to store users and event information
--   Construct a Web application for visualization of and interaction with the collected data
-
-***
-
+* Integrate Google Maps API into our app with filters
+* Build a mongoDB non-relational database to store users and event information
+* Construct a Web application for visualization of and interaction with the collected data
 Home Court is built with the MERN stack, a combination of following four technologies: MongoDB, Express, React, and Node.
 
 

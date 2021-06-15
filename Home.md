@@ -55,9 +55,9 @@ We will need to:
 ### Day 1
 * Complete user authentication setup - **All**
 * Set up user and events backend: models, validations, & routes - **Matt Y.**
-* Test and seed database with users and events via Postman - **Matt Y.**
 * Start Google Maps API research and implementation - **Moustafa**
 * Construct React-Redux skeleton - **Will & Matt B.**
+* Test and seed database with users and events via Postman API - **Matt Y.**
 ### Day 2
 * Connect user authentication database to React front end
 * Work on home page styling 
